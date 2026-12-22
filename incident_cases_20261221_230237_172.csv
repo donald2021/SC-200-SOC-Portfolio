@@ -1,0 +1,2 @@
+﻿Name,Case ID,Incident ID,Status,Priority score,Created on,Assigned to,Severity,Classification,Determination,Tags,Active alerts,Associated threats,Impacted assets,Last updated on,Last updated by,Last activity,First activity,Category,Detection sources,Service sources
+aie involving one user,1,1,New,2,2026-12-21T19:47:03.9933333+00:00,,medium,unknown,unknown,,1 / 1,Associated threat,"1 Account, 1 Mailbox",2026-12-21T19:47:07.6033245+00:00,Microsoft 365 Defender-CaseManagement,2026-12-21T19:47:02+00:00,2026-12-21T19:47:02+00:00,Exploit,Manual,"Defender XDR, Office 365"
